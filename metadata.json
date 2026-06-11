@@ -1,0 +1,6 @@
+{
+  "name": "MediPicks",
+  "description": "Premium online healthcare and medicine shopping platform featuring a smart symptom-based medical assistant and comprehensive e-commerce experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

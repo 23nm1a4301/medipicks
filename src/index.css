@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --color-medical-blue: #2563EB;
+  --color-soft-green: #F0FDF4;
+  --color-soft-blue-border: #E2E8F0;
+}
+
+@utility shadow-premium {
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
+
+@utility gradient-hero {
+  background: linear-gradient(135deg, #EFF6FF 0%, #FFFFFF 100%);
+}
+
+@utility assistant-card {
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #F8FAFC;
+  color: #1E293B;
+}
